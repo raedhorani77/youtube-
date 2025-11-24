@@ -1,0 +1,59 @@
+/* -------------------------------------------------
+   Global resets & layout
+   ------------------------------------------------- */
+*,
+*::before,
+*::after {box-sizing:border-box;}
+body {margin:0; font-family:system-ui,Helvetica,Arial,sans-serif; background:#f4f7fb; color:#333;}
+header, footer {background:#222; color:#fff; text-align:center; padding:1.5rem;}
+header h1 {margin:0; font-size:2rem;}
+header p {margin:.5rem 0 1rem; font-size:.9rem; opacity:.9;}
+footer a {color:#ffdf70;}
+
+/* -------------------------------------------------
+   Search bar
+   ------------------------------------------------- */
+#search {
+  width: 90%;
+  max-width: 600px;
+  padding: .8rem;
+  font-size: .95rem;
+  border: none;
+  border-radius: 6px;
+}
+
+/* -------------------------------------------------
+   Main content
+   ------------------------------------------------- */
+main {max-width:1200px; margin:auto; padding:2rem;}
+section {margin-bottom:3rem;}
+section h2 {border-bottom:2px solid #ddd; padding-bottom:.4rem; margin-bottom:1rem;}
+
+/* -------------------------------------------------
+   Video grid
+   ------------------------------------------------- */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(260px,1fr));
+  gap:1rem;
+}
+.card {
+  background:#fff;
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+  transition:transform .15s;
+}
+.card:hover {transform:translateY(-3px);}
+.card img {width:100%; display:block;}
+.card h3 {
+  margin:0;
+  font-size:1rem;
+  line-height:1.3;
+  padding:.6rem;
+}
+
+/* -------------------------------------------------
+   Footer
+   ------------------------------------------------- */
+footer {font-size:.85rem;}
